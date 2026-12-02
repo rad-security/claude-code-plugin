@@ -2,7 +2,7 @@
 # test-cursor-adapter.sh — Contract tests for Cursor adapter
 set -euo pipefail
 
-SCRIPT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+SCRIPT_DIR="$(cd "$(dirname "$0")/../plugins/agentkeeper" && pwd)"
 ADAPTER="${SCRIPT_DIR}/scripts/adapters/cursor-adapter.sh"
 PASS=0
 FAIL=0
