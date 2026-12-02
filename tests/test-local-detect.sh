@@ -8,7 +8,7 @@
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-PLUGIN_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+PLUGIN_ROOT="$(cd "$SCRIPT_DIR/../plugins/agentkeeper" && pwd)"
 DETECT="${PLUGIN_ROOT}/scripts/local-detect.sh"
 FIXTURES="${SCRIPT_DIR}/fixtures"
 
