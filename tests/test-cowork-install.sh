@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+ROOT_DIR="$(cd "$(dirname "$0")/../plugins/agentkeeper" && pwd)"
 INSTALLER="$ROOT_DIR/scripts/cowork-install.sh"
 STATUS="$ROOT_DIR/scripts/cowork-status.sh"
 UNINSTALL="$ROOT_DIR/scripts/cowork-uninstall.sh"

@@ -79,7 +79,7 @@ In local-only mode (no account connected):
 Run tests:
 
 ```bash
-cd plugin && bash tests/run-all.sh
+bash tests/run-all.sh   # from the repository root
 ```
 
 Test with Claude Code:

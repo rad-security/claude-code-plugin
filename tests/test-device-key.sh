@@ -5,7 +5,7 @@
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-PLUGIN_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+PLUGIN_DIR="$(cd "$SCRIPT_DIR/../plugins/agentkeeper" && pwd)"
 
 # shellcheck disable=SC1091
 source "$PLUGIN_DIR/scripts/lib/device-key.sh"

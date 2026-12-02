@@ -4,7 +4,7 @@
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-PLUGIN_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+PLUGIN_ROOT="$(cd "$SCRIPT_DIR/../plugins/agentkeeper" && pwd)"
 ADAPTER="${PLUGIN_ROOT}/scripts/adapters/gemini-adapter.sh"
 
 PASS=0
