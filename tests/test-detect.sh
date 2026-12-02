@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # test-detect.sh — Test harness for local-detect.sh
-# Run: bash scripts/test-detect.sh
+# Run: bash tests/test-detect.sh
 set -euo pipefail
 
-SCRIPT="$(cd "$(dirname "$0")" && pwd)/local-detect.sh"
+SCRIPT="$(cd "$(dirname "$0")/../plugins/agentkeeper/scripts" && pwd)/local-detect.sh"
 PASS=0
 FAIL=0
 TOTAL=0
