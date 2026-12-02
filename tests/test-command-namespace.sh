@@ -4,7 +4,7 @@
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-PLUGIN_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
+PLUGIN_DIR="$(cd "${SCRIPT_DIR}/../plugins/agentkeeper" && pwd)"
 SKILLS_DIR="${PLUGIN_DIR}/skills"
 
 RESERVED_REGEX='^(login|logout|help|plugin|clear|compact|doctor|resume)$'
